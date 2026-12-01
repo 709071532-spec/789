@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="瀏覽及查詢文創系歷屆學生得獎作品。">
+  <title>榮譽牆｜文化創意產業學系</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="works.js" defer></script>
+  <script src="archive.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#works">跳至作品查詢</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">文</span><span>文化創意產業學系<small>CULTURAL & CREATIVE INDUSTRIES</small></span></a>
+      <nav aria-label="主選單"><a href="#works">榮譽牆</a><a href="#about">關於典藏</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow"><span></span> STUDENT AWARDS ARCHIVE</p>
+          <h1>榮譽牆<span>。</span></h1>
+          <p class="hero-copy">從地方故事到當代設計，<br>在這裡看見文創系學生的得獎作品。</p>
+          <a class="primary" href="#works">探索作品</a>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="orbit second"></div><div class="orbit third"></div><span class="star">✳</span><span class="art-caption">CULTURE<br>IN THE MAKING</span></div>
+      </div>
+    </section>
+    <section id="works" class="wrap archive" aria-labelledby="works-heading">
+      <div class="section-head">
+        <div><p class="eyebrow"><span></span> THE COLLECTION</p><h2 id="works-heading">歷屆得獎作品</h2></div>
+        <p id="demo-note" class="demo" hidden>目前展示示範作品</p>
+      </div>
+      <form id="filters" class="filters" role="search" aria-label="查詢得獎作品">
+        <label>關鍵字<input id="query" type="search" placeholder="作品、作者、競賽或獎項"></label>
+        <label>得獎年度<select id="year"><option value="">全部年度</option></select></label>
+        <label>作品類別<select id="category"><option value="">全部類別</option></select></label>
+        <button class="reset" type="reset">清除條件</button>
+      </form>
+      <p id="count" class="count" role="status"></p>
+      <div id="grid" class="grid"></div>
+      <noscript>請開啟 JavaScript 以瀏覽及查詢得獎作品。</noscript>
+    </section>
+    <section id="about" class="about">
+      <div class="wrap"><p class="eyebrow"><span></span> ABOUT THE ARCHIVE</p><h2>關於典藏</h2><p>榮譽牆收錄文創系學生的得獎作品，保留每件作品的創作構想、參賽紀錄與創作者資訊。</p></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><strong>文化創意產業學系</strong><a href="#top">回到頁首</a></div></footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog"><button type="submit" class="close" aria-label="關閉作品詳情" autofocus>×</button></form>
+    <div id="detail-body"></div>
+  </dialog>
+</body>
+</html>
